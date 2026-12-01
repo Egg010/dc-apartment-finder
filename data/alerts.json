@@ -1,4 +1,49 @@
 {
-  "generated": "2026-11-29T19:12:51+00:00",
-  "events": []
+  "generated": "2026-12-01T00:02:21+00:00",
+  "events": [
+    {
+      "kind": "new-advertised-unit",
+      "building": "The Burton",
+      "unit": "0404",
+      "plan": null,
+      "price": 2147,
+      "priceBasis": "total",
+      "observedAt": "2026-12-01T00:02:21+00:00",
+      "sourceUrl": "https://hotpads.com/the-burton-washington-dc-20002-249j70w/pad",
+      "note": "New sub-$2,200 advertised 1BR base/total price, NOT verified all-in or Feb-compatible."
+    },
+    {
+      "kind": "new-advertised-unit",
+      "building": "The Florian",
+      "unit": "New415",
+      "plan": null,
+      "price": 2100,
+      "priceBasis": "advertised",
+      "observedAt": "2026-12-01T00:02:21+00:00",
+      "sourceUrl": "https://hotpads.com/the-florian-washington-dc-20002-23z8r3b/pad",
+      "note": "New sub-$2,200 advertised 1BR base/total price, NOT verified all-in or Feb-compatible."
+    },
+    {
+      "kind": "new-advertised-unit",
+      "building": "The Florian",
+      "unit": "New122",
+      "plan": null,
+      "price": 2105,
+      "priceBasis": "advertised",
+      "observedAt": "2026-12-01T00:02:21+00:00",
+      "sourceUrl": "https://hotpads.com/the-florian-washington-dc-20002-23z8r3b/pad",
+      "note": "New sub-$2,200 advertised 1BR base/total price, NOT verified all-in or Feb-compatible."
+    },
+    {
+      "kind": "new-advertised-unit",
+      "building": "The Florian",
+      "unit": "911",
+      "plan": null,
+      "price": 2165,
+      "priceBasis": "advertised",
+      "observedAt": "2026-12-01T00:02:21+00:00",
+      "sourceUrl": "https://hotpads.com/the-florian-washington-dc-20002-23z8r3b/pad",
+      "note": "New sub-$2,200 advertised 1BR base/total price, NOT verified all-in or Feb-compatible."
+    }
+  ]
 }
