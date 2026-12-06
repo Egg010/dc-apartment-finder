@@ -1,4 +1,27 @@
 {
-  "generated": "2026-12-05T19:13:51+00:00",
-  "events": []
+  "generated": "2026-12-06T19:15:11+00:00",
+  "events": [
+    {
+      "kind": "new-advertised-unit",
+      "building": "The Shay",
+      "unit": "W-416",
+      "plan": null,
+      "price": 2100,
+      "priceBasis": "advertised",
+      "observedAt": "2026-12-06T19:15:11+00:00",
+      "sourceUrl": "https://hotpads.com/the-shay-washington-dc-20001-wd9v5g/pad",
+      "note": "New sub-$2,200 advertised 1BR base/total price, NOT verified all-in or Feb-compatible."
+    },
+    {
+      "kind": "new-advertised-unit",
+      "building": "The Florian",
+      "unit": "1111",
+      "plan": null,
+      "price": 2154,
+      "priceBasis": "advertised",
+      "observedAt": "2026-12-06T19:15:11+00:00",
+      "sourceUrl": "https://hotpads.com/the-florian-washington-dc-20002-23z8r3b/pad",
+      "note": "New sub-$2,200 advertised 1BR base/total price, NOT verified all-in or Feb-compatible."
+    }
+  ]
 }
