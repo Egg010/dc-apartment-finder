@@ -1,4 +1,38 @@
 {
-  "generated": "2026-12-13T02:49:41+00:00",
-  "events": []
+  "generated": "2026-12-14T02:26:54+00:00",
+  "events": [
+    {
+      "kind": "new-advertised-unit",
+      "building": "Loree Grand at Union Place",
+      "unit": "0218",
+      "plan": null,
+      "price": 2032,
+      "priceBasis": "advertised",
+      "observedAt": "2026-12-14T02:26:54+00:00",
+      "sourceUrl": "https://hotpads.com/loree-grand-at-union-place-washington-dc-20002-skyqtt/pad",
+      "note": "New sub-$2,200 advertised 1BR base/total price, NOT verified all-in or Feb-compatible."
+    },
+    {
+      "kind": "new-advertised-unit",
+      "building": "The Shay",
+      "unit": "W-508",
+      "plan": null,
+      "price": 2087,
+      "priceBasis": "advertised",
+      "observedAt": "2026-12-14T02:26:54+00:00",
+      "sourceUrl": "https://hotpads.com/the-shay-washington-dc-20001-wd9v5g/pad",
+      "note": "New sub-$2,200 advertised 1BR base/total price, NOT verified all-in or Feb-compatible."
+    },
+    {
+      "kind": "new-advertised-unit",
+      "building": "The Florian",
+      "unit": "1216",
+      "plan": null,
+      "price": 2195,
+      "priceBasis": "advertised",
+      "observedAt": "2026-12-14T02:26:54+00:00",
+      "sourceUrl": "https://hotpads.com/the-florian-washington-dc-20002-23z8r3b/pad",
+      "note": "New sub-$2,200 advertised 1BR base/total price, NOT verified all-in or Feb-compatible."
+    }
+  ]
 }
