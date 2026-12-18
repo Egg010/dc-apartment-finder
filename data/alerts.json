@@ -1,16 +1,4 @@
 {
-  "generated": "2026-12-17T17:12:02+00:00",
-  "events": [
-    {
-      "kind": "new-advertised-unit",
-      "building": "The Shay",
-      "unit": "607",
-      "plan": null,
-      "price": 2055,
-      "priceBasis": "advertised",
-      "observedAt": "2026-12-17T17:12:02+00:00",
-      "sourceUrl": "https://hotpads.com/the-shay-washington-dc-20001-wd9v5g/pad",
-      "note": "New sub-$2,200 advertised 1BR base/total price, NOT verified all-in or Feb-compatible."
-    }
-  ]
+  "generated": "2026-12-18T16:45:13+00:00",
+  "events": []
 }
