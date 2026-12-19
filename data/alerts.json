@@ -1,4 +1,18 @@
 {
-  "generated": "2026-12-18T16:45:13+00:00",
-  "events": []
+  "generated": "2026-12-19T15:52:15+00:00",
+  "events": [
+    {
+      "kind": "unit-price-drop",
+      "building": "The Burton",
+      "unit": "0316",
+      "plan": null,
+      "price": 2101,
+      "previousPrice": 2198,
+      "change": -97,
+      "priceBasis": "total",
+      "observedAt": "2026-12-19T15:52:15+00:00",
+      "sourceUrl": "https://hotpads.com/the-burton-washington-dc-20002-249j70w/pad",
+      "note": "Advertised price changed for same unit; confirm fees and February start."
+    }
+  ]
 }
